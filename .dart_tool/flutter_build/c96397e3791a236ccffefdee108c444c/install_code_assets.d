@@ -1,0 +1,1 @@
+ C:\\New\ folder\\pasteleria\\.dart_tool\\flutter_build\\c96397e3791a236ccffefdee108c444c\\native_assets.json: 

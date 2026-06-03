@@ -1,0 +1,1 @@
+ C:\\New\ folder\\pasteleria\\.dart_tool\\flutter_build\\61a39bdb670b6b999e48f897507da304\\dart_build_result.json:  C:\\New\ folder\\pasteleria\\.dart_tool\\package_config.json C:\\New\ folder\\pasteleria\\pubspec.yaml C:\\tools\\flutter\\bin\\cache\\dart-sdk\\version c:\\new\ folder\\pasteleria\\.dart_tool\\package_config.json
